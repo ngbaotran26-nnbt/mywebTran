@@ -1,0 +1,236 @@
+<style>
+    .design-by {
+        text-align: center;
+        margin-top: 15px;
+        font-size: 16px;
+        font-weight: bold;
+        animation: fadeUp 2s ease-in-out infinite alternate;
+    }
+
+    .design-by span {
+        background: linear-gradient(90deg, #f97316, #ec4899, #8b5cf6);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: colorMove 3s linear infinite;
+    }
+
+    @keyframes fadeUp {
+        from {
+            opacity: 0.6;
+            transform: translateY(5px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(-5px);
+        }
+    }
+
+    @keyframes colorMove {
+        from {
+            filter: hue-rotate(0deg);
+        }
+        to {
+            filter: hue-rotate(360deg);
+        }
+    }
+</style>
+
+<div class="design-by">
+    Design by <span>Nguyễn Ngọc Bảo Trân</span>
+</div>
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Báo tường lớp 12A4</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: linear-gradient(135deg, #dbeafe, #fef3c7);
+            animation: bgMove 8s infinite alternate;
+        }
+
+        @keyframes bgMove {
+            from { background-position: left; }
+            to { background-position: right; }
+        }
+
+        header {
+            background: linear-gradient(to right, #2563eb, #60a5fa);
+            color: white;
+            text-align: center;
+            padding: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+            letter-spacing: 2px;
+        }
+
+        .container {
+            width: 90%;
+            margin: 30px auto;
+        }
+
+        .section {
+            background: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        .section:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.25);
+        }
+
+        h2 {
+            color: #1e40af;
+            border-left: 6px solid #60a5fa;
+            padding-left: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .gallery img {
+            width: 100%;
+            border-radius: 10px;
+            transition: transform 0.4s, filter 0.4s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.1);
+            filter: brightness(1.2);
+        }
+
+        video {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        /* ===== FORM GỬI CẢM NGHĨ ===== */
+        .feedback-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .feedback-form input,
+        .feedback-form textarea {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #93c5fd;
+            outline: none;
+            transition: border 0.3s, box-shadow 0.3s;
+        }
+
+        .feedback-form input:focus,
+        .feedback-form textarea:focus {
+            border-color: #2563eb;
+            box-shadow: 0 0 8px rgba(37,99,235,0.5);
+        }
+
+        .feedback-form button {
+            width: 130px;
+            padding: 10px;
+            background: linear-gradient(to right, #2563eb, #60a5fa);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s, background 0.3s;
+        }
+
+        .feedback-form button:hover {
+            transform: scale(1.1);
+            background: linear-gradient(to right, #1e40af, #3b82f6);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #1e3a8a;
+            color: white;
+            font-style: italic;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌸 Chắp Cánh Ước Mơ 🌸</h1>
+    <p>Báo tường chào mừng năm học mới – Lớp 12A4</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Lời Ngỏ</h2>
+        <p>
+            Tuổi học trò là quãng thời gian đẹp nhất trong cuộc đời mỗi con người.
+            Báo tường này là nơi lưu giữ kỷ niệm, ước mơ và tình bạn của tập thể lớp 12A4.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Góc Ảnh Kỷ Niệm</h2>
+        <div class="gallery">
+            <img src="https://i.imgur.com/W1c9gnA.png">
+            <img src="https://i.imgur.com/CWpt9sV.jpeg">
+            <img src="https://i.imgur.com/aVzL8Xj.jpeg">
+            <img src="https://i.imgur.com/a5g6v8C.jpeg">
+        </div>
+    </div>
+
+   <div class="section">
+    <h2>Video </h2>
+
+    <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:12px;">
+        <iframe 
+            src="https://www.youtube.com/embed/GgQFO8dL5XQ"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+            style="position:absolute; top:0; left:0; width:100%; height:100%;">
+        </iframe>
+    </div>
+</div>
+
+    <!-- ===== PHẦN BỊ THIẾU: GỬI CẢM NGHĨ ===== -->
+    <div class="section">
+        <h2>Gửi Cảm Nghĩ</h2>
+        <form class="feedback-form">
+            <label>Họ và tên:</label>
+            <input type="text" placeholder="Nhập họ tên" required>
+
+            <label>Lớp:</label>
+            <input type="text" placeholder="Ví dụ: 12A4">
+
+            <label>Cảm nghĩ:</label>
+            <textarea rows="4" placeholder="Hãy chia sẻ cảm nghĩ của bạn..." required></textarea>
+
+            <button type="submit">Gửi</button>
+        </form>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 – Báo tường lớp 12A4 | Đoàn kết – Năng động – Sáng tạo
+</footer>
+
+</body>
+</html>
